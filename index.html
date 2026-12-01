@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TODO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>할 일</h1>
+
+    <form id="add-form" autocomplete="off">
+      <input id="new-todo" type="text" placeholder="무엇을 해야 하나요?" maxlength="200" aria-label="새 할 일" autofocus>
+      <button type="submit">추가</button>
+    </form>
+
+    <nav class="filters" aria-label="필터">
+      <button data-filter="all" class="active">전체</button>
+      <button data-filter="active">진행 중</button>
+      <button data-filter="done">완료</button>
+    </nav>
+
+    <ul id="list"></ul>
+    <p id="empty" class="empty" hidden></p>
+
+    <footer>
+      <span id="count"></span>
+      <button id="clear-done" type="button">완료 항목 삭제</button>
+    </footer>
+    <p class="hint">항목을 더블클릭하면 수정할 수 있어요.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
